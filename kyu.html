@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KyU Students Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="kyu.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <i class="fa-solid fa-bars menu-toggle"></i>
+            <h1>KyU Students Portal</h1>
+        </div>
+        <div class="nav-center">
+            Welcome to the new student portal...
+        </div>
+        <div class="nav-right">
+            <span class="user-welcome">
+                <i class="fa-solid fa-university"></i> 
+                Welcome: HAIDAR NYAWA ZUMA
+            </span>
+            <i class="fa-solid fa-gear" style="cursor: pointer;"></i>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <div class="avatar">KyU</div>
+                <div>
+                    <div>Online</div>
+                    <div class="status-online"></div>
+                </div>
+            </div>
+
+            <div class="sidebar-heading">MAIN NAVIGATION</div>
+            
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="#">
+                        <div class="menu-link-content"><i class="fa-solid fa-gauge"></i> Dashboard</div>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <div class="menu-link-content"><i class="fa-solid fa-clock"></i> Financials</div>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="#">
+                        <div class="menu-link-content"><i class="fa-solid fa-graduation-cap"></i> Academics</div>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#"><i class="fa-regular fa-circle"></i> Register Units</a></li>
+                        <li><a href="#"><i class="fa-regular fa-circle"></i> Provisional Results</a></li>
+                        <li><a href="#"><i class="fa-regular fa-circle"></i> Lecturer Evaluation</a></li>
+                        <li><a href="#"><i class="fa-regular fa-circle"></i> Exam Cards</a></li>
+                        <li><a href="#"><i class="fa-regular fa-circle"></i> Academic Requisitions</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">
+                        <div class="menu-link-content"><i class="fa-solid fa-user-check"></i> Students Clearance</div>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <div class="menu-link-content"><i class="fa-solid fa-gears"></i> Settings</div>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-content">
+            <div class="breadcrumb">
+                <i class="fa-solid fa-gauge"></i> Dashboard &gt; Dashboard
+            </div>
+
+            <section class="financial-cards">
+                <div class="card bg-orange">
+                    <div class="card-main">
+                        <i class="fa-solid fa-tag card-icon"></i>
+                        <div class="card-info">
+                            <div class="card-title">Total Billed:</div>
+                            <div class="card-amount">Ksh. 669624.00</div>
+                        </div>
+                    </div>
+                    <a class="card-footer">View Details <i class="fa-solid fa-arrow-circle-right"></i></a>
+                </div>
+
+                <div class="card bg-green">
+                    <div class="card-main">
+                        <i class="fa-regular fa-heart card-icon"></i>
+                        <div class="card-info">
+                            <div class="card-title">Total Paid:</div>
+                            <div class="card-amount">Ksh. 439170.00</div>
+                        </div>
+                    </div>
+                    <a class="card-footer">View Details <i class="fa-solid fa-arrow-circle-right"></i></a>
+                </div>
+
+                <div class="card bg-blue">
+                    <div class="card-main">
+                        <i class="fa-regular fa-comment card-icon"></i>
+                        <div class="card-info">
+                            <div class="card-title">Balance:</div>
+                            <div class="card-amount">Ksh. 230454.00</div>
+                        </div>
+                    </div>
+                    <a class="card-footer">View Details <i class="fa-solid fa-arrow-circle-right"></i></a>
+                </div>
+            </section>
+
+            <section class="profile-row">
+                
+                <div class="panel">
+                    <div class="panel-header">
+                        <span>User Profile</span>
+                        <div class="panel-tools">
+                            <i class="fa-solid fa-minus" style="margin-right: 8px;"></i>
+                            <i class="fa-solid fa-times"></i>
+                        </div>
+                    </div>
+                    <div class="panel-body user-profile-body">
+                        <div class="profile-img-container">
+                            <img src="https://via.placeholder.com/160x180" alt="Student Passport Photo">
+                        </div>
+                        <div class="reg-number">CT101/G/20354/23</div>
+                        
+                        <div class="prog-section">
+                            <div class="prog-title"><i class="fa-solid fa-book"></i> Programme</div>
+                            <div class="prog-code">CT 101 - </div>
+                            
+                            <select class="stage-dropdown">
+                                <option>My Stage</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel" style="border-top-color: #3c8dbc;">
+                    <div class="panel-header">
+                        <span>Personal Information</span>
+                        <button class="btn-update">Update Profile</button>
+                    </div>
+                    <div class="panel-body">
+                        <table class="info-table">
+                            <tr>
+                                <td class="info-label">Admission No:</td>
+                                <td class="info-value">CT101/G/20354/23</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">ID/ Passport:</td>
+                                <td class="info-value">42722374</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Full Name:</td>
+                                <td class="info-value">HAIDAR NYAWA ZUMA</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Gender:</td>
+                                <td class="info-value">Male</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Date of Birth:</td>
+                                <td class="info-value">19/04/2004</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Phone Number:</td>
+                                <td class="info-value">0115560991</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Email Address:</td>
+                                <td class="info-value"></td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">Postal Address:</td>
+                                <td class="info-value">122</td>
+                            </tr>
+                            <tr>
+                                <td class="info-label">KyU Email:</td>
+                                <td class="info-value">haidarnyawa87@gmail.com</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
